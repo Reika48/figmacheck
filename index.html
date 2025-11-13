@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Top-up e-Money via NFC — Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Top Up e‑Money (NFC)</h1>
+      <p class="subtitle">Pilih nominal, bayar dari rekening, lalu tap kartu ke ponsel.</p>
+    </header>
+
+    <section class="card">
+      <label for="cardSelect">Pilih Kartu e‑money</label>
+      <select id="cardSelect" aria-label="Pilih kartu e-money">
+        <option value="brizzi">BRIZZI • 1234</option>
+        <option value="emoney">e-Money • 5678</option>
+      </select>
+
+      <label for="amount">Nominal Top-up</label>
+      <div class="amount-grid">
+        <button class="preset" data-value="20000">Rp20.000</button>
+        <button class="preset" data-value="50000">Rp50.000</button>
+        <button class="preset" data-value="100000">Rp100.000</button>
+        <button class="preset" data-value="200000">Rp200.000</button>
+        <button class="preset" data-value="500000">Rp500.000</button>
+        <button class="preset" data-value="1000000">Rp1.000.000</button>
+      </div>
+
+      <label for="amountInput">Atau masukkan nominal</label>
+      <input id="amountInput" inputmode="numeric" placeholder="10000" />
+
+      <button id="payBtn" class="primary">Bayar dan Tap Kartu</button>
+    </section>
+
+    <section class="card log" aria-live="polite">
+      <h2>Status</h2>
+      <ul id="logList"></ul>
+    </section>
+
+    <div id="nfcModal" class="modal" hidden>
+      <div class="modal-content">
+        <h3>Tap Kartu ke Ponsel</h3>
+        <p>Tempelkan kartu e‑money ke bagian belakang ponsel. (Demo: klik tombol "Simulasi Tap")</p>
+        <button id="simulateTap">Simulasi Tap NFC</button>
+        <button id="cancelTap" class="ghost">Batal</button>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <small>Prototype — tidak terkoneksi ke backend / issuer.</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

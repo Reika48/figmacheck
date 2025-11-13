@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="780" viewBox="0 0 360 780">
+  <rect width="100%" height="100%" fill="#0e0b0c"/>
+  <text x="20" y="48" fill="#fff" font-family="Inter, Arial" font-size="18" font-weight="700">Top Up e‑Money — Mobile</text>
+  <text x="20" y="78" fill="#bfb6b6" font-size="12">Pilih nominal & tap kartu</text>
+  <rect x="16" y="110" width="328" height="110" rx="10" fill="#1b1517" stroke="#fff" opacity="0.06"/>
+  <text x="28" y="140" fill="#fff" font-size="14" font-weight="600">Pilih Kartu</text>
+  <rect x="28" y="150" width="304" height="28" rx="6" fill="#000" opacity="0.14"/>
+  <text x="28" y="200" fill="#fff" font-size="14" font-weight="600">Nominal</text>
+  <g fill="#fff" font-weight="700" font-size="13">
+    <rect x="28" y="210" width="88" height="36" rx="8" fill="#2b1b1b"/>
+    <rect x="124" y="210" width="88" height="36" rx="8" fill="#2b1b1b"/>
+    <rect x="220" y="210" width="88" height="36" rx="8" fill="#2b1b1b"/>
+  </g>
+  <rect x="28" y="262" width="304" height="40" rx="8" fill="#0f0c0d" stroke="#fff" opacity="0.04"/>
+  <text x="28" y="304" fill="#fff" font-size="14" font-weight="700">Bayar dan Tap Kartu</text>
+</svg>
